@@ -8,3 +8,5 @@ If your preferred language is missing. You can add your own [translation on Tran
  * When the file is ready, then you need to compile it with: msgfmt -o filename.mo filename.po
  * If msgfmt is not found, install the package gettext (apt install -y gettext)
  * If you edit a previous translation, you may need to update the translation cache: go to Setup - General - Performance, enable Debug mode, clear translation cache
+
+Tip: You can also use [POEdit](https://poedit.net/) to edit and compile a .po file to .mo through UI.
