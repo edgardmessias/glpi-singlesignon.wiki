@@ -1,6 +1,6 @@
 Most of the plug-in logic is into the ``inc/provider.class.php`` file of the plug-in.
 
-1. The plugin redirects the user web browser to the SSO **URL Authorization** with additional parameters (the user is redirected to this URL after clicking into the "Sign on with [SSO Provider]") of ``checkAuthorization()`` PHP function.
+1. The plugin redirects the user web browser to the SSO **Authorize URL** with additional parameters (the user is redirected to this URL after clicking into the "Sign on with [SSO Provider]") of ``checkAuthorization()`` PHP function.
 
 2. After the login, it returns the result of the authentication to the **Callback URL** of the plug-in, that will retrieve the access token to request additional user info (e.g. e-mail, surname etc.) from SSO provider, as seen in ``checkAccessToken()`` PHP function. 
 
